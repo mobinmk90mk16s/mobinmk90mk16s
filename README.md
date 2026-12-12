@@ -46,6 +46,18 @@ Route::get('/mobin-karimi', function () {
 ```
 ---
 
+💻 I'm a passionate Backend Developer who enjoys building reliable, scalable, and efficient web applications.
+
+🚀 My main focus is on PHP and Laravel, where I work on developing RESTful APIs, designing databases, and building secure backend systems using clean code and MVC architecture.
+
+🎨 Besides backend development, I also have experience with frontend technologies like HTML, CSS, JavaScript, and React.js.
+
+📚 I'm always eager to learn new technologies, improve my problem-solving skills, and turn creative ideas into practical solutions.
+
+🎯 **My Goal:** To become a better developer every day and build applications that make a difference.
+
+---
+
 ## 🛠️ Tech Stack
 
 ### 🎨 Frontend Development

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Mobin Karimi Banner">
+  <img src="https://raw.githubusercontent.com/mobinmk90mk16s/mobinmk90mk16s/main/banner.png" width="100%" alt="Mobin Karimi Banner">
 </p>
 
 <p align="center">

@@ -116,3 +116,13 @@ Route::get('/mobin-karimi', function () {
   <br>
   🔹 Learning New Technologies
 </p>
+
+---
+
+<p align="center">
+  <b>💙 Turning Ideas Into Code.</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,100:1D4ED8&height=120&section=footer" />
+</p>

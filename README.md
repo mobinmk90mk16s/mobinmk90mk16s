@@ -58,50 +58,41 @@ Route::get('/mobin-karimi', function () {
 
 ---
 
-## 🛠️ Tech Stack
+<h2 align="center">🛠️ Tech Stack</h2>
 
-### 🎨 Frontend Development
+<h3 align="center">🎨 Frontend Development</h3>
 
-<table align="center">
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=html" width="45"><br>HTML5</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=css" width="45"><br>CSS3</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=js" width="45"><br>JavaScript</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=react" width="45"><br>React.js</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=tailwind" width="45"><br>Tailwind</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=bootstrap" width="45"><br>Bootstrap</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark" />
+</p>
 
-### ⚙️ Backend Development
+<p align="center">
+  HTML5　 CSS3　 JavaScript　 React.js　 Tailwind CSS　 Bootstrap
+</p>
 
-<table align="center">
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=php" width="45"><br>PHP</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=laravel" width="45"><br>Laravel</td>
-</tr>
-</table>
+---
 
-### 🗄️ Database
+<h3 align="center">⚙️ Backend Development</h3>
 
-<table align="center">
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="45"><br>MySQL</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark" />
+</p>
 
-### 🔧 Tools & Technologies
+<p align="center">
+  PHP　　 Laravel　　 MySQL
+</p>
 
-<table align="center">
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=git" width="45"><br>Git</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=github" width="45"><br>GitHub</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="45"><br>VS Code</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=vite" width="45"><br>Vite</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=npm" width="45"><br>npm</td>
-</tr>
-</table>
+---
 
+<h3 align="center">🔧 Tools & Technologies</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,npm&theme=dark" />
+</p>
+
+<p align="center">
+  Git　　 GitHub　　 VS Code　　 Vite　　 npm
+</p>
 ---
 ## 📊 GitHub Statistics
 

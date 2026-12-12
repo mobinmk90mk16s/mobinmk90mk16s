@@ -94,9 +94,25 @@ Route::get('/mobin-karimi', function () {
   Git　　 GitHub　　 VS Code　　 Vite　　 npm
 </p>
 ---
-## 📊 GitHub Statistics
-
+ 📊 GitHub Statistics
+---
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mobinmk90mk16s&show_icons=true&theme=tokyonight&bg_color=080F1E&title_color=38BDF8&icon_color=1D4ED8&text_color=E2E8F0&hide_border=true&count_private=true" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mobinmk90mk16s&layout=compact&theme=tokyonight&bg_color=080F1E&title_color=38BDF8&text_color=E2E8F0&hide_border=true" width="40%" />
+</p>
+
+---
+
+## 🚀 Currently Working On
+
+<p align="center">
+  🔹 Building Web Applications with Laravel
+  <br>
+  🔹 Developing RESTful APIs
+  <br>
+  🔹 Improving Database Design Skills
+  <br>
+  🔹 Writing Clean & Maintainable Code
+  <br>
+  🔹 Learning New Technologies
 </p>
